@@ -1,6 +1,6 @@
 # vsplit
 
-Pin a Claude reply to a side pane so it stays put while the chat scrolls on, like `:vsplit` in Vim. A Claude Code mod.
+A Claude Code mod that lets you pin a Claude reply to a side pane so it stays put while the chat scrolls on, like `:vsplit` in Vim.
 
 Each pin gets its own tab in a pane docked beside the transcript. Scroll the main chat freely; the pinned reply stays where you can see it.
 
