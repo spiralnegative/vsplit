@@ -1,0 +1,12 @@
+{
+  "name": "vsplit",
+  "owner": { "name": "Monika Georgieva" },
+  "description": "vsplit: pin Claude replies to a side pane in Claude Code",
+  "plugins": [
+    {
+      "name": "vsplit",
+      "source": "./",
+      "description": "Pin a Claude reply to a side pane, one tab per pin, like a Vim :vsplit"
+    }
+  ]
+}

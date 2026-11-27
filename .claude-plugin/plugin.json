@@ -1,0 +1,9 @@
+{
+  "name": "vsplit",
+  "version": "0.1.0",
+  "description": "Pin a Claude reply to a side pane, one tab per pin, like a Vim :vsplit",
+  "author": { "name": "Monika Georgieva" },
+  "license": "MIT",
+  "keywords": ["pin", "side-pane", "split", "vim", "mod"],
+  "types": "./types/index.d.ts"
+}
