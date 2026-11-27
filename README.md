@@ -4,6 +4,8 @@ Pin a Claude reply to a side pane so it stays put while the chat scrolls on, lik
 
 Each pin gets its own tab in a pane docked beside the transcript. Scroll the main chat freely; the pinned reply stays where you can see it.
 
+<img width="2148" height="1250" alt="Screenshot 2026-11-27 at 15 07 36" src="https://github.com/user-attachments/assets/43945925-6f70-4e81-bd05-00198d80a555" />
+
 ## Usage
 
 | Do this | To |
